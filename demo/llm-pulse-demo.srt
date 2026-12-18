@@ -1,0 +1,51 @@
+1
+00:00:01,554 --> 00:00:04,375
+LLM Pulse: Open-source AI usage monitor & proxy gateway for your chatbots and apps.
+
+2
+00:00:09,343 --> 00:00:12,155
+Step 1: Add your model token rates in Model Pricing so every call calculates exact USD cost.
+
+3
+00:00:12,615 --> 00:00:15,019
+Saved! Input ($0.15/1M) and Output ($0.60/1M) rates are now stored in PostgreSQL.
+
+4
+00:00:15,943 --> 00:00:18,549
+Step 2: Create a Project to organize each chatbot or AI service and track its spend.
+
+5
+00:00:20,432 --> 00:00:23,034
+Step 3: Store your real OpenAI/Anthropic key encrypted in the Provider Vault.
+
+6
+00:00:24,022 --> 00:00:26,837
+Step 4: Issue a Virtual Key (sk-obs-...) with a $0.02 budget cap and prompt logging.
+
+7
+00:00:27,836 --> 00:00:30,654
+Copy the key or code snippet anytime—just point your chatbot's baseURL to this proxy.
+
+8
+00:00:32,325 --> 00:00:35,340
+Budget Warning: Spend ($0.0250) exceeded the $0.0200 cap—the progress bar turns red!
+
+9
+00:00:37,079 --> 00:00:39,885
+Let's test this overspent key in AI Playground—the proxy automatically blocks it (HTTP 429).
+
+10
+00:00:41,235 --> 00:00:44,049
+Blocked! 'Virtual key budget limit exceeded'—protecting your wallet from runaway bots.
+
+11
+00:00:45,577 --> 00:00:48,380
+Request Logs: Every LLM call is logged with status, tokens, cost, latency, and filters.
+
+12
+00:00:49,601 --> 00:00:52,608
+Overview: View total spend, input/output tokens, requests, latency, and daily usage charts.
+
+13
+00:00:54,450 --> 00:00:57,256
+Self-host with Docker & PostgreSQL. Full control over keys, budgets, and AI observability.
